@@ -17,8 +17,8 @@ class Encoder {
     return this;
   }
   timestamp() {
-    const date = new Date().toISOString().split(/-|T|:/);
-    this.str = `${date[0]}${date[1]}${date[2]}sofse`;
+    const date = new Date();
+    this.str = `${date.getFullYear()}${date.getMonth() + 1}${date.getDate()}sofse`;
     return this;
   }
   toString() {
